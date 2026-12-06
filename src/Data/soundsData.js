@@ -208,6 +208,8 @@ import pedro from './gallery/pedro.gif'
 import acabou from './gallery/acabou.png'
 import callate from './gallery/callate.png'
 import arreglado from './gallery/arreglado.png'
+import aaii from './gallery/aaii.png'
+import reprobar from './gallery/reprobar.png'
 
 
 import abrechetadaAudio from './sounds/!abrachetada.mp3'
@@ -404,6 +406,8 @@ import pedroAudio from './sounds/!pedro.mp3'
 import acabouAudio from './sounds/!acabou.mp3'
 import callateAudio from './sounds/!callate.mp3'
 import arregladoAudio from './sounds/!arreglado.mp3'
+import aaiiAudio from './sounds/!aaii.mp3'
+import reprobarAudio from './sounds/!reprobar.mp3'
 
 const soundsData = [
   { id: 'abrechetada', image: abrechetada, audio: abrechetadaAudio },
@@ -604,7 +608,9 @@ const soundsData = [
   {id: "pedro", image: pedro, audio: pedroAudio},
   {id: "acabou", image: acabou, audio: acabouAudio},
   {id: "callate", image: callate, audio: callateAudio},
-  {id: "arreglado", image: arreglado, audio: arregladoAudio}
+  {id: "arreglado", image: arreglado, audio: arregladoAudio},
+  {id: "aaii", image: aaii, audio: aaiiAudio},
+  {id: "reprobar", image: reprobar, audio: reprobarAudio}
 
 ]
 
