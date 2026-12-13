@@ -210,6 +210,9 @@ import callate from './gallery/callate.png'
 import arreglado from './gallery/arreglado.png'
 import aaii from './gallery/aaii.png'
 import reprobar from './gallery/reprobar.png'
+import penseem from './gallery/penseem.gif'
+import pickpocket from './gallery/pickpocket.png'
+import basura from './gallery/basura.gif'
 
 
 import abrechetadaAudio from './sounds/!abrachetada.mp3'
@@ -408,6 +411,9 @@ import callateAudio from './sounds/!callate.mp3'
 import arregladoAudio from './sounds/!arreglado.mp3'
 import aaiiAudio from './sounds/!aaii.mp3'
 import reprobarAudio from './sounds/!reprobar.mp3'
+import penseemAudio from './sounds/!penseem.mp3'
+import pickpocketAudio from './sounds/!pickpocket.mp3'
+import basuraAudio from './sounds/!basura.mp3'
 
 const soundsData = [
   { id: 'abrechetada', image: abrechetada, audio: abrechetadaAudio },
@@ -610,7 +616,10 @@ const soundsData = [
   {id: "callate", image: callate, audio: callateAudio},
   {id: "arreglado", image: arreglado, audio: arregladoAudio},
   {id: "aaii", image: aaii, audio: aaiiAudio},
-  {id: "reprobar", image: reprobar, audio: reprobarAudio}
+  {id: "reprobar", image: reprobar, audio: reprobarAudio},
+  {id: "penseem", image: penseem, audio: penseemAudio},
+  {id: "pickpocket", image: pickpocket, audio: pickpocketAudio},
+  {id: "basura", image: basura, audio: basuraAudio}
 
 ]
 
